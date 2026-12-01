@@ -1,0 +1,9 @@
+target/
+streambox_cache/
+jcef-bundle/
+.idea/
+*.iml
+*.log
+debug.log
+MediaDeviceSalts
+MediaDeviceSalts-journal
